@@ -15,3 +15,7 @@ Welcome to the Educational-Materials wiki!
 //        *
 //       * *
 //     *     *
+
+
+1.  설치 ~ 배열
+2.  객체
