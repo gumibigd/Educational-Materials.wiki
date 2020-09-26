@@ -17,5 +17,5 @@ Welcome to the Educational-Materials wiki!
 //     *     *
 
 
-1.  설치 ~ 배열
+1.  설치 ~ 배열, 예외처리
 2.  객체
