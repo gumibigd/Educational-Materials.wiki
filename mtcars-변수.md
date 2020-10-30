@@ -1,5 +1,7 @@
 
 * 변수명	변수설명
+***
+
 * mpg	연비 (Miles per Gallon)
 * cyl	실린더 개수
 * disp	배기량
