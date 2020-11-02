@@ -1,0 +1,1 @@
+LAWD_CD <- region_cd %>% filter(str_detect(region, "서울특별시"))
