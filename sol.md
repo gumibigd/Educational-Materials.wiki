@@ -1,1 +1,0 @@
-http://www.soldesks.co.kr/gukgi/view.php?LectureCode=gukg
