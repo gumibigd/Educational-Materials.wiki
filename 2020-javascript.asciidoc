@@ -1,0 +1,1 @@
+* https://almanac.httparchive.org/en/2020/javascript#libraries
