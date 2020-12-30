@@ -1,7 +1,5 @@
-Welcome to the Educational-Materials wiki!
-
-
 * 프로젝트 조 편성 
+
 * 1조 (조장-강재혁) : 오병욱, 김경민, 김건호, 박성주
                    김대현, 강재혁, 서원석
                    이경민, 박찬호, 서재덕, 문제훈 
