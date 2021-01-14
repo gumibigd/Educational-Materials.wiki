@@ -1,0 +1,22 @@
+		Context context = new InitialContext();
+		DataSource dataSource = (DataSource)context.lookup("java:comp/env/" + "jdbc/dbconn");
+		Connection connection = dataSource.getConnection();
+		System.out.println("DBCP연동 완료");
+		System.out.println("Connection 객체 : " + connection.toString());
+		System.out.println("스레드 명 : " + Thread.currentThread().getName());
+
+
+
+
+    <Resource 
+    	name = "jdbc/dbconn"
+    	auth = "Container"
+    	driverClassName = "com.mysql.cj.jdbc.Driver"
+    	url = "jdbc:mysql://localhost:3306/testdb?serverTimezone=UTC"
+    	username = "root"
+    	password = "0217"
+    	type = "javax.sql.DataSource"
+    	maxActive = "50"
+    	maxIdle = "10"
+    	maxWait = "5000"
+    />
