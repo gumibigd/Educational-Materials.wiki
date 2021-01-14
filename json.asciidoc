@@ -1,0 +1,7 @@
+set @json = '{ "user" :
+		[
+			{"username" : "이순신", "height" : 182},
+			{"username" : "이도", "height" : 184},
+			{"username" : "이제", "height" : 186}
+		]
+}';
