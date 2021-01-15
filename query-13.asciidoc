@@ -1,3 +1,5 @@
+
+
 INSERT INTO user VALUES('YJS', '유재석', 1972, '서울', '010', '11111111', 178, '2008-8-8');
 INSERT INTO user VALUES('KHD', '강호동', 1970, '경북', '011', '22222222', 182, '2007-7-7');
 INSERT INTO user VALUES('KKJ', '김국진', 1965, '서울', '019', '33333333', 171, '2009-9-9');
@@ -21,3 +23,5 @@ INSERT INTO buy VALUES(NULL, 'LHJ', '청바지', '의류', 50,   1);
 INSERT INTO buy VALUES(NULL, 'PSH', '운동화', NULL   , 30,   2);
 INSERT INTO buy VALUES(NULL, 'LHJ', '책'    , '서적', 15,   1);
 INSERT INTO buy VALUES(NULL, 'PSH', '운동화', NULL   , 30,   2);
+
+
