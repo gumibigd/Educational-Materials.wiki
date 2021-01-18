@@ -1,0 +1,1 @@
+<img alt="" src="C:/workspace-jsp/upload/<%= product.getFilename() %>"  style="width: 100%" >
