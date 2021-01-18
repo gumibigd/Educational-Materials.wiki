@@ -1,1 +1,2 @@
 * http://oss.opensagres.fr/tern.repository/1.2.1/
+* https://github.com/angelozerr/tern.java/releases/download/tern.java-1.2.1/tern.repository-1.2.1.zip
