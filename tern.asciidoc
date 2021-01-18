@@ -1,1 +1,1 @@
-* http://oss.opensagres.fr/tern.repository/1.2.0/
+* http://oss.opensagres.fr/tern.repository/1.2.1/
